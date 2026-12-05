@@ -1,11 +1,11 @@
 {
-    "name": "ai_business_os",
-    "short_name": "ai_business_os",
+    "name": "AI Business OS",
+    "short_name": "Business OS",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#145C4A",
+    "theme_color": "#145C4A",
+    "description": "Sales, stock, udhaar and reports for small shops.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
